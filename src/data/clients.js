@@ -22,6 +22,7 @@ export const clients = [
   { name: "Hadiha", slug: "hadiha-outline", ratio: 1.06, projectIds: ["hadiha"] },
   { name: "AI Syria", slug: "ai-syria", ratio: 3.06, projectIds: ["ai-syria"] },
   { name: "Gravity Wrestling Academy", slug: "gravity", ratio: 0.84, projectIds: ["gravity-wrestling"] },
+  { name: "Brilliant Homes Painters", slug: "brilliant-homes", ratio: 3.72, projectIds: ["brilliant-homes-painters"] },
 ];
 
 /** projectId -> client mark, for projects that have one. */

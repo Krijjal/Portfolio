@@ -14,7 +14,7 @@ export function ClientLogos() {
           id="clients-heading"
           className="shrink-0 text-sm leading-snug text-[var(--color-text-muted)] md:w-40"
         >
-          Sites built for teams across Saudi Arabia, Syria and beyond
+          Sites built for teams across Saudi Arabia, Syria, Canada and beyond
         </h2>
         <div className="logo-marquee min-w-0 flex-1">
           <div className="logo-marquee__track">

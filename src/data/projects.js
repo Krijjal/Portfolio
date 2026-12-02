@@ -280,4 +280,25 @@ export const projects = [
     imageUrl: withBase("/projects/peace-city.webp"),
     liveUrl: "https://peacecity.vercel.app",
   },
+  {
+    id: "brilliant-homes-painters",
+    name: "Brilliant Homes Painters",
+    sector: "Home services",
+    tagline: "Lead-focused site for an owner-run house painting company in London, Ontario.",
+    context:
+      "Brilliant Homes Painters is an interior, exterior and kitchen cabinet painting company in London, Ontario, where the owner, Moni, quotes every job, paints with his crew and walks every room with the homeowner before they pay.",
+    problem:
+      "Local painting is a crowded, trust-driven search: homeowners compare a handful of near-identical contractors and call the one that feels most reliable, so the site had to make this owner's personal guarantees obvious and turn a visit into an estimate request.",
+    solution:
+      "Led with the owner and his commitments (on every job, no deposit, same-day free estimate, 3-year warranty), then backed them with before-and-after photos from his own jobs, a plain walkthrough of how a painting day runs, homeowner reviews and a FAQ, with a call button and an estimate form on every screen.",
+    stack: ["Next.js", "Local SEO", "UI/UX", "Lead generation", "Conversion copywriting"],
+    outcome:
+      "Shipped a fast, locally focused site that presents a small owner-run business as the dependable choice and routes visitors straight to a call or a free estimate.",
+    proofPoints: [
+      "Live at brillianthomespainters.ca, targeting London, Ontario searches",
+      "Clear calls to action throughout: phone, free-estimate form and same-day response",
+    ],
+    imageUrl: withBase("/projects/brilliant-homes.webp"),
+    liveUrl: "https://www.brillianthomespainters.ca",
+  },
 ];

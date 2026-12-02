@@ -46,7 +46,7 @@ export function WorkShowcase() {
               Selected work
             </h2>
             <p className="mt-4 text-pretty text-base leading-relaxed text-[var(--color-text-muted)]">
-              {projects.length} production sites across healthcare, finance, industry, ecommerce and sport, all live today.
+              {projects.length} production sites across healthcare, finance, industry, home services, ecommerce and sport, all live today.
             </p>
           </div>
           <Link
